@@ -4,7 +4,7 @@
    "description": "JS Code Standards for all SilverMine projects - eslint enforcement",
    "main": "index.js",
    "scripts": {
-      "check-node-version": "check-node-version --npm 11.19.1",
+      "check-node-version": "check-node-version --npm 11.21.3",
       "test": "npm run test:plugin && npm run eslint",
       "test:plugin": "node --test plugin/tests/rules/*.test.js",
       "release": "standard-version",
